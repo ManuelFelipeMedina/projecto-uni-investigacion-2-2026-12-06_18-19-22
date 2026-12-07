@@ -3,18 +3,19 @@ using UnityEngine;
 
 public class save_location : MonoBehaviour
 {   
-    [SerializeField]
-    public int Value = 67;
+    private bool buissy;
     [SerializeField]
     public Vector3 SnapPosition;
     [SerializeField]
     public Quaternion SnapRotation;
 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         this.SnapPosition = transform.position;
-        this.SnapRotation = transform.rotation;        
+        this.SnapRotation = transform.rotation;      
+        this.buissy = true;  
     }
 
     // Update is called once per frame
